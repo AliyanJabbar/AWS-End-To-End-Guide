@@ -128,6 +128,8 @@
 # ------------------------------------ now the logs will not occupy local space anymore ------------------------------------
 
 
+import utils.transport
+import utils.session
 import os
 import logging
 import boto3
